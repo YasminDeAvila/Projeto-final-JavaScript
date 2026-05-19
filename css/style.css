@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    background-color: #F8F4C8;
+    font-family: Arial, sans-serif;
+}
+
+
+#principal {
+    width: 100%;
+    text-align: center;
+}
+
+
+nav,
+footer {
+    background-color: #046937;
+    height: 40px;
+    width: 100%;
+}
+
+
+header {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+header img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+
+}
+
+header p {
+    position: absolute;
+    color: white;
+    font-weight: bold;
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 50px 80px;
+    border-radius: 15px;
+    font-size: 50px;
+    transition: background 0.3s;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+header p:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+#titulo p {
+    background-color: #046937;
+    color: white;
+    padding: 9px 20px;
+    border-radius: 10px;
+    margin: 20px 0px;
+    font-weight: bold;
+    display: inline-block;
+    font-size: 30px;
+    transition: background 0.3s;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#titulo p:hover {
+    background-color: #73e290;
+    color: white;
+}
+
+
+#menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    gap: 40px;
+    max-width: 670px;
+    margin: 0px auto 40px;
+}
+
+.botões {
+    background-color: #6fa97d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    width: 200px;
+    height: 85px;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+.botões:hover {
+    background-color: #73e290;
+
+}
+
+.iresultados {
+    background-color: #f5f3ff;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 15px;
+    min-height: 100px;
+}
+
+#iresultados h2 {
+    text-align: center;
+    color: #215d2c;
+    margin-bottom: 15px;
+}
+
+#iresultados input {
+    padding: 10px;
+    margin: 4px;
+    border: 2px solid #4ad3dc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 20px;
+    width: 150px;
+}
+
+#iresultados p {
+    margin-top: 15px;
+    font-size: 23px;
+    color: #38844c;
+}
+
+#iresultados button {
+    background-color: #30b0ae;
+    color: white;
+    border: none;
+    padding: 10px 19px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    font-size: 18px;
+    gap: 40px;
+}
+
+#iresultados button:hover {
+    background-color: #0b3774;
+}
+
+
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+
+}
+
+footer p {
+    padding: 10px 0px;
+    font-weight: bold;
+}
